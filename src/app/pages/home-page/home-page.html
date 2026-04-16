@@ -1,0 +1,25 @@
+<app-head-title title="Home Page" />
+
+<section class="flex flex-col gap-4">
+    <article>
+        <h2 class="text-2xl font-bold">Traditional Property</h2>
+        <p>Value: {{ traditionalProperty }}</p>
+    </article>
+    <article>
+        <h2 class="text-2xl font-bold">Signal Property</h2>
+        <p>Value: {{ signalProperty() }}</p>
+    </article>
+
+    <div class="flex gap-2">
+        <button class="bg-blue-500 text-white px-4 py-2 rounded" (click)="changeTraditionalProperty()">Change
+            Traditional
+            Property</button>
+        <button class="bg-blue-500 text-white px-4 py-2 rounded" (click)="changeSignalProperty()">Change Signal
+            Property</button>
+        <button class="bg-blue-500 text-white px-4 py-2 rounded" (click)="signalProperty.set('Irra Vazquez 2')">Change
+            AGAIN Signal
+            Property</button>
+    </div>
+</section>
+
+<app-head-title [title]="signalProperty()" />
